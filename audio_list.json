@@ -1,0 +1,29 @@
+{
+  "audio_list": [
+    {
+      "id": 1,
+      "name": "record_1",
+      "url": "https://cdn.jsdelivr.net/gh/prince-247/my-audio-files@main/record_1.mp3"
+    },
+    {
+      "id": 2,
+      "name": "record_2",
+      "url": "https://cdn.jsdelivr.net/gh/prince-247/my-audio-files@main/record_2.mp3"
+    },
+    {
+      "id": 3,
+      "name": "record_3",
+      "url": "https://cdn.jsdelivr.net/gh/prince-247/my-audio-files@main/record_3.mp3"
+    },
+    {
+      "id": 4,
+      "name": "record_4",
+      "url": "https://cdn.jsdelivr.net/gh/prince-247/my-audio-files@main/record_4.mp3"
+    },
+    {
+      "id": 5,
+      "name": "record_5",
+      "url": "https://cdn.jsdelivr.net/gh/prince-247/my-audio-files@main/record_5.mp3"
+    }
+  ]
+}

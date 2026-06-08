@@ -1,29 +1,44 @@
 {
-  "audio_list": [
+  "persons": [
     {
       "id": 1,
-      "name": "record_1",
-      "url": "https://cdn.jsdelivr.net/gh/prince-247/my-audio-files@main/record_1.mp3"
+      "name": "Ajay",
+      "avatarColor": "avatar_purple",
+      "showVideo": true,
+      "showAudio": true,
+      "audioUrl": "https://raw.githubusercontent.com/prince-247/my-audio-files/main/record_1.mp3"
     },
     {
       "id": 2,
-      "name": "record_2",
-      "url": "https://cdn.jsdelivr.net/gh/prince-247/my-audio-files@main/record_2.mp3"
+      "name": "Lila",
+      "avatarColor": "avatar_teal",
+      "showVideo": true,
+      "showAudio": true,
+      "audioUrl": "https://raw.githubusercontent.com/prince-247/my-audio-files/main/record_2.mp3"
     },
     {
       "id": 3,
-      "name": "record_3",
-      "url": "https://cdn.jsdelivr.net/gh/prince-247/my-audio-files@main/record_3.mp3"
+      "name": "Sara",
+      "avatarColor": "avatar_pink",
+      "showVideo": false,
+      "showAudio": true,
+      "audioUrl": "https://raw.githubusercontent.com/prince-247/my-audio-files/main/record_3.mp3"
     },
     {
       "id": 4,
-      "name": "record_4",
-      "url": "https://cdn.jsdelivr.net/gh/prince-247/my-audio-files@main/record_4.mp3"
+      "name": "Joya",
+      "avatarColor": "avatar_amber",
+      "showVideo": true,
+      "showAudio": false,
+      "audioUrl": ""
     },
     {
       "id": 5,
-      "name": "record_5",
-      "url": "https://cdn.jsdelivr.net/gh/prince-247/my-audio-files@main/record_5.mp3"
+      "name": "Jay",
+      "avatarColor": "avatar_blue",
+      "showVideo": true,
+      "showAudio": true,
+      "audioUrl": "https://raw.githubusercontent.com/prince-247/my-audio-files/main/record_5.mp3"
     }
   ]
 }
